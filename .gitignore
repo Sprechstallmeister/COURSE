@@ -1,0 +1,10 @@
+target/
+*.jar
+*.class
+.idea/
+*.iml
+pgdata/
+rabbitmq-data/
+node_modules/
+.DS_Store
+*.log
